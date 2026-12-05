@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -57,7 +57,7 @@
             {
               "@type": "Question",
               "name": "How to apply for admission at PTMHSS Thrikkadeeri?",
-              "acceptedAnswer": {"@type": "Answer", "text": "Submit an online enquiry form on our website or visit the school office at Thrikkadeeri Panchayat, Ottapalam, Palakkad. Call 0466 2380351 for details."}
+              "acceptedAnswer": {"@type": "Answer", "text": "Submit an online enquiry form on our website or visit the school office at Kuttikkode, Thrikkadeeri-II, Ottapalam-Cherpulassery Road, Palakkad - 679502 (Mon-Sat, 9:00 AM - 5:00 PM). Call 0466-2380351 (HS) or 0466-2380352 (HSS) for details."}
             },
             {
               "@type": "Question",
@@ -165,6 +165,52 @@
             </div>
         </section>
 
+        <!-- Leadership & Official Contact Directory Section -->
+        <section class="section-padding section-alt-bg" id="directory">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="subtitle">Official Contact Directory</span>
+                    <h2 class="section-title">Reach the Right Administrative Wing</h2>
+                    <p class="header-para">Dedicated contact desks for the High School (HS) and Higher Secondary (HSS) wings.</p>
+                    <div class="divider"></div>
+                </div>
+
+                <div class="info-cards-grid three-col">
+                    <div class="info-panel-card">
+                        <span class="code-pill" style="margin-bottom: 0.75rem;">HS Code: 20044</span>
+                        <h3>High School (HS) Desk</h3>
+                        <ul class="desk-meta-list">
+                            <li><i class="fa-solid fa-user-tie"></i> <span><strong>Headmaster:</strong> Sudha M. V.</span></li>
+                            <li><i class="fa-solid fa-phone"></i> <a href="tel:04662380351">0466-2380351</a></li>
+                            <li><i class="fa-solid fa-envelope"></i> <a href="mailto:peeteeyemhs@gmail.com">peeteeyemhs@gmail.com</a></li>
+                            <li><i class="fa-solid fa-book"></i> <span>Classes VIII, IX &amp; X (Malayalam &amp; English Medium)</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="info-panel-card">
+                        <span class="code-pill" style="margin-bottom: 0.75rem;">HSS Code: 9137</span>
+                        <h3>Higher Secondary (HSS) Desk</h3>
+                        <ul class="desk-meta-list">
+                            <li><i class="fa-solid fa-user-graduate"></i> <span><strong>Principal:</strong> Muhammed Asharaf V. (M.A., M.Ed, M.Phil)</span></li>
+                            <li><i class="fa-solid fa-phone"></i> <a href="tel:04662380352">0466-2380352</a></li>
+                            <li><i class="fa-solid fa-envelope"></i> <a href="mailto:ptm9137@gmail.com">ptm9137@gmail.com</a></li>
+                            <li><i class="fa-solid fa-flask"></i> <span>Classes XI &amp; XII (DHSE Codes 01, 05, 36, 39)</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="info-panel-card">
+                        <span class="code-pill" style="margin-bottom: 0.75rem;">UDISE: 32060800513</span>
+                        <h3>Campus Address &amp; Hours</h3>
+                        <ul class="desk-meta-list">
+                            <li><i class="fa-solid fa-location-dot"></i> <span>Kuttikkode, Thrikkadeeri-II, Ottapalam–Cherpulassery Road, Palakkad, Kerala – 679502</span></li>
+                            <li><i class="fa-solid fa-clock"></i> <span><strong>Hours:</strong> Monday to Saturday, 9:00 AM – 5:00 PM</span></li>
+                            <li><i class="fa-solid fa-envelope-open-text"></i> <span><strong>Nearby Post Offices:</strong> Trikkatiri &amp; Munnurkode</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <!-- Admission Inquiry Form Section -->
         <section class="enquiry-section section-padding" id="enquiry">
             <div class="container">
@@ -176,7 +222,7 @@
                         <div class="contact-bullets">
                             <div class="bullet-item">
                                 <i class="fa-solid fa-calendar-check"></i>
-                                <span>Admissions open for classes 8th to 12th</span>
+                                <span>Admissions open for Classes 8 to 12</span>
                             </div>
                             <div class="bullet-item">
                                 <i class="fa-solid fa-paste"></i>
@@ -184,13 +230,21 @@
                             </div>
                             <div class="bullet-item">
                                 <i class="fa-solid fa-phone-volume"></i>
-                                <span>Quick support: 0466 2380351</span>
+                                <span>HS: 0466-2380351 | HSS: 0466-2380352</span>
+                            </div>
+                            <div class="bullet-item">
+                                <i class="fa-solid fa-clock"></i>
+                                <span>Office Hours: Mon–Sat, 9:00 AM – 5:00 PM</span>
                             </div>
                         </div>
                     </div>
                     
                     <div class="enquiry-form-wrapper">
                         <h3>Admission Enquiry Form</h3>
+                        <div class="form-fee-note">
+                            <i class="fa-solid fa-circle-info"></i>
+                            <span>Note: No registration fees for aided courses at PTMHSS Thrikkadeeri.</span>
+                        </div>
                         <form id="admission-enquiry-form" novalidate>
                             <div class="form-group-row">
                                 <div class="form-group">
@@ -209,14 +263,16 @@
                                 <div class="form-group">
                                     <label for="apply-grade">Grade Applying For <span class="required">*</span></label>
                                     <select id="apply-grade" name="applyGrade" required>
-                                        <option value="" disabled selected>Select Class</option>
-                                        <option value="8">Class VIII (HS)</option>
-                                        <option value="9">Class IX (HS)</option>
-                                        <option value="10">Class X (HS)</option>
-                                        <option value="11-science">Class XI - HSE Science</option>
-                                        <option value="11-commerce">Class XI - HSE Commerce</option>
-                                        <option value="12-science">Class XII - HSE Science</option>
-                                        <option value="12-commerce">Class XII - HSE Commerce</option>
+                                        <option value="" disabled selected>Select Class / Stream</option>
+                                        <option value="8">Class VIII (High School)</option>
+                                        <option value="9">Class IX (High School)</option>
+                                        <option value="10">Class X (High School)</option>
+                                        <option value="11-science-biomaths">Class XI — DHSE 01: Science (Bio-Maths)</option>
+                                        <option value="11-science-cs">Class XI — DHSE 05: Science (Computer Science)</option>
+                                        <option value="11-commerce-ca">Class XI — DHSE 36: Commerce (Computer App.)</option>
+                                        <option value="11-commerce-maths">Class XI — DHSE 39: Commerce (Maths / Stats)</option>
+                                        <option value="12-science">Class XII — HSS Science (Codes 01 / 05)</option>
+                                        <option value="12-commerce">Class XII — HSS Commerce (Codes 36 / 39)</option>
                                     </select>
                                     <span class="error-msg" id="err-apply-grade">Please select a class</span>
                                 </div>
@@ -272,11 +328,12 @@
                         <span>PTMHSS Thrikkadeeri</span>
                     </div>
                     <p class="school-address">
-                        Thrikkadeeri Panchayat, Ottapalam Taluk,<br>
-                        Palakkad District, Kerala, India - 679502
+                        Kuttikkode, Thrikkadeeri-II,<br>
+                        Ottapalam–Cherpulassery Road,<br>
+                        Palakkad, Kerala – 679502
                     </p>
                     <p class="udise-code">
-                        <strong>UDISE School Code:</strong> 32060800513
+                        <strong>UDISE:</strong> 32060800513 | <strong>HS:</strong> 20044 | <strong>HSS:</strong> 9137
                     </p>
                     <div class="social-links">
                         <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
@@ -294,14 +351,14 @@
                             <i class="fa-solid fa-phone"></i>
                             <div>
                                 <span>High School (HS):</span>
-                                <a href="tel:04662380351">0466 2380351</a>
+                                <a href="tel:04662380351">0466-2380351</a>
                             </div>
                         </div>
                         <div class="contact-row">
                             <i class="fa-solid fa-phone"></i>
                             <div>
-                                <span>Higher Secondary (HSE):</span>
-                                <a href="tel:04662380352">0466 2380352</a>
+                                <span>Higher Secondary (HSS):</span>
+                                <a href="tel:04662380352">0466-2380352</a>
                             </div>
                         </div>
                         <div class="contact-row">
@@ -314,8 +371,15 @@
                         <div class="contact-row">
                             <i class="fa-solid fa-envelope"></i>
                             <div>
-                                <span>HSE Email:</span>
+                                <span>HSS Email:</span>
                                 <a href="mailto:ptm9137@gmail.com">ptm9137@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-row">
+                            <i class="fa-solid fa-clock"></i>
+                            <div>
+                                <span>Hours:</span>
+                                <span>Mon–Sat, 9:00 AM – 5:00 PM</span>
                             </div>
                         </div>
                     </div>

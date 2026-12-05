@@ -6,10 +6,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // --- Dynamic Announcements Database Logic ---
     const defaultAnnouncements = [
-        { id: "1", text: "Admissions Open for High School (8th, 9th, 10th) and HSE (Science, Commerce) for the Academic Year 2026-27. Enquire Now!", urgent: true },
-        { id: "2", text: "Outstanding results achieved by our Higher Secondary students in the Kerala State Board Examination!", urgent: false },
-        { id: "3", text: "PTMHSS National Service Scheme (NSS) special camp dates announced for upcoming winter holidays.", urgent: false },
-        { id: "4", text: "Registration begins for Little KITES IT Club's advanced coding bootcamp.", urgent: false }
+        { id: "1", text: "Admissions Open for 2026–27: High School (Classes 8–10, Malayalam & English Medium) & HSS DHSE Codes 01, 05 (Science) & 36, 39 (Commerce). No registration fee for aided courses!", urgent: true },
+        { id: "2", text: "PTMHSS scored 441 points at the 2026 Ottapalam Sub-District Sasthrolsavam & represented Palakkad at the 2026 State Science Fair (Code 20044)!", urgent: false },
+        { id: "3", text: "Atal Tinkering Lab (ATL) student innovator teams reached the Top 500 in the national ATL Marathon!", urgent: false },
+        { id: "4", text: "PTMHSS NSS annual winter special camp & Little KITEs IT Bootcamp schedules announced.", urgent: false }
     ];
 
     // Get announcements from localStorage or set defaults
@@ -328,10 +328,10 @@ document.addEventListener('DOMContentLoaded', () => {
                 step++;
                 current += increment;
                 if (step >= steps) {
-                    stat.textContent = target;
+                    stat.textContent = target.toLocaleString('en-IN');
                     clearInterval(timer);
                 } else {
-                    stat.textContent = Math.floor(current);
+                    stat.textContent = Math.floor(current).toLocaleString('en-IN');
                 }
             }, stepTime);
         });

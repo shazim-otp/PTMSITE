@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -55,14 +55,17 @@
           "@type": "ItemList",
           "name": "Student Clubs at PTMHSS Thrikkadeeri",
           "itemListElement": [
-            {"@type": "ListItem", "position": 1, "name": "National Service Scheme (NSS)"},
-            {"@type": "ListItem", "position": 2, "name": "Scouts & Guides"},
-            {"@type": "ListItem", "position": 3, "name": "Little KITES IT Club"},
-            {"@type": "ListItem", "position": 4, "name": "Science & Maths Club"},
-            {"@type": "ListItem", "position": 5, "name": "Junior Red Cross (JRC)"},
-            {"@type": "ListItem", "position": 6, "name": "Vidyarangam Kala Sahitya Arts Club"},
-            {"@type": "ListItem", "position": 7, "name": "Vimukthi & Health Club"},
-            {"@type": "ListItem", "position": 8, "name": "Environment & Social Club"}
+            {"@type": "ListItem", "position": 1, "name": "Atal Tinkering Lab (ATL)"},
+            {"@type": "ListItem", "position": 2, "name": "National Service Scheme (NSS)"},
+            {"@type": "ListItem", "position": 3, "name": "Scouts & Guides"},
+            {"@type": "ListItem", "position": 4, "name": "Little KITEs IT Unit"},
+            {"@type": "ListItem", "position": 5, "name": "Science & Maths Club"},
+            {"@type": "ListItem", "position": 6, "name": "Junior Red Cross (JRC)"},
+            {"@type": "ListItem", "position": 7, "name": "Kalolsavam Cultural Wing"},
+            {"@type": "ListItem", "position": 8, "name": "Sports & Athletics Club"},
+            {"@type": "ListItem", "position": 9, "name": "Vidyarangam Kala Sahitya Arts Club"},
+            {"@type": "ListItem", "position": 10, "name": "Vimukthi & Health Club"},
+            {"@type": "ListItem", "position": 11, "name": "Environment & Social Club"}
           ]
         }
       ]
@@ -168,18 +171,27 @@
                 <div class="clubs-filter-bar">
                     <div class="search-box">
                         <i class="fa-solid fa-magnifying-glass"></i>
-                        <input type="text" id="club-search-input" placeholder="Search clubs (e.g. NSS, Science)...">
+                        <input type="text" id="club-search-input" placeholder="Search clubs (e.g. NSS, Kalolsavam, Sports)...">
                     </div>
                     <div class="filter-buttons" id="club-filter-buttons">
                         <button class="filter-btn active" data-filter="all">All Clubs</button>
                         <button class="filter-btn" data-filter="service">Service & Leadership</button>
                         <button class="filter-btn" data-filter="academic">Academic & Tech</button>
-                        <button class="filter-btn" data-filter="creative">Arts & Wellness</button>
+                        <button class="filter-btn" data-filter="creative">Arts, Culture &amp; Sports</button>
                     </div>
                 </div>
 
                 <div class="clubs-grid" id="clubs-grid">
 
+                    <!-- Atal Tinkering Lab (ATL) -->
+                    <div class="club-card" data-category="academic">
+                        <div class="club-header">
+                            <span class="club-tag tag-academic">STEM &amp; Innovation</span>
+                            <div class="club-icon"><i class="fa-solid fa-robot"></i></div>
+                        </div>
+                        <h3>Atal Tinkering Lab (ATL)</h3>
+                        <p>Selected under NITI Aayog's Atal Innovation Mission (AIM) for robotics, electronics, and prototyping; student innovator teams reached the <strong>Top 500 in the ATL Marathon</strong>.</p>
+                    </div>
 
                     <!-- NSS -->
                     <div class="club-card" data-category="service">
@@ -188,7 +200,7 @@
                             <div class="club-icon"><i class="fa-solid fa-handshake-angle"></i></div>
                         </div>
                         <h3>National Service Scheme (NSS)</h3>
-                        <p>Exclusively for Higher Secondary students, the NSS unit organizes community service programs, organic farming, and public awareness camps.</p>
+                        <p>Active NSS unit conducting annual winter special camps, community service programs, organic farming, and public awareness initiatives.</p>
                     </div>
 
                     <!-- Scouts & Guides -->
@@ -197,8 +209,8 @@
                             <span class="club-tag tag-service">Service</span>
                             <div class="club-icon"><i class="fa-solid fa-compass"></i></div>
                         </div>
-                        <h3>Scouts & Guides</h3>
-                        <p>Developing character, resourcefulness, and outdoor survival skills through scouts camps, hikes, and environmental rescue drills.</p>
+                        <h3>Scouts &amp; Guides</h3>
+                        <p>Developing character, resourcefulness, and leadership through scout camps, outdoor training, and community service drills.</p>
                     </div>
 
                     <!-- Little KITES -->
@@ -207,8 +219,8 @@
                             <span class="club-tag tag-academic">Academic</span>
                             <div class="club-icon"><i class="fa-solid fa-laptop-code"></i></div>
                         </div>
-                        <h3>Little KITES (IT Club)</h3>
-                        <p>Kerala's award-winning IT initiative, training students in scratch coding, robotics, 3D blender animation, hardware fixes, and web layouts.</p>
+                        <h3>Little KITEs IT Unit</h3>
+                        <p>Registered Kerala Infrastructure and Technology for Education (KITE) student IT unit conducting advanced coding bootcamps, robotics, and digital media training.</p>
                     </div>
 
                     <!-- Science Club -->
@@ -229,6 +241,26 @@
                         </div>
                         <h3>Environment & Social Club</h3>
                         <p>Fosters environmental stewardship through clean campus drives, planting trees, local history surveys, and forestry tours.</p>
+                    </div>
+
+                    <!-- Kalolsavam Cultural Wing -->
+                    <div class="club-card" data-category="creative">
+                        <div class="club-header">
+                            <span class="club-tag tag-creative">Culture &amp; Arts</span>
+                            <div class="club-icon"><i class="fa-solid fa-masks-theater"></i></div>
+                        </div>
+                        <h3>Kalolsavam Cultural Wing</h3>
+                        <p>Training students in classical &amp; folk arts, music, literature, and stage events for Kerala School Kalolsavam—highlighted by our <strong>HSS Oppana (2023–24 showcase)</strong> and <strong>126 school points</strong> in 2023.</p>
+                    </div>
+
+                    <!-- Sports & Athletics Club -->
+                    <div class="club-card" data-category="creative">
+                        <div class="club-header">
+                            <span class="club-tag tag-creative">Sports</span>
+                            <div class="club-icon"><i class="fa-solid fa-futbol"></i></div>
+                        </div>
+                        <h3>Sports &amp; Athletics Club</h3>
+                        <p>Promoting physical fitness, teamwork, and inter-school competition across <strong>Football, Volleyball, Badminton</strong>, and track &amp; field events on our campus playground.</p>
                     </div>
 
                     <!-- Vidyarangam & Arts -->
@@ -264,6 +296,44 @@
             </div>
         </section>
 
+        <!-- Achievements Showcase Section -->
+        <section class="section-padding section-alt-bg" id="achievements">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="subtitle">Public Achievements</span>
+                    <h2 class="section-title">Achievements &amp; Recognition Showcase</h2>
+                    <p class="header-para">Verified milestones across state science fairs, national innovation marathons, cultural festivals, and academic scholarships.</p>
+                    <div class="divider"></div>
+                </div>
+
+                <div class="info-cards-grid">
+                    <div class="info-panel-card">
+                        <div class="achievement-highlight-badge"><i class="fa-solid fa-flask"></i> 441 Points &bull; State Science Fair</div>
+                        <h3>Kerala School Sasthrolsavam (2026)</h3>
+                        <p>Scored <strong>441 points</strong> at the 2026 Ottapalam Sub-District Sasthrolsavam and represented Palakkad district at the <strong>2026 State Science Fair</strong> (HSS/VHSS Science category, Code 20044).</p>
+                    </div>
+
+                    <div class="info-panel-card">
+                        <div class="achievement-highlight-badge"><i class="fa-solid fa-microchip"></i> National Top 500</div>
+                        <h3>ATL Marathon Innovation</h3>
+                        <p>Selected under NITI Aayog's Atal Innovation Mission (AIM), PTMHSS student innovator teams reached the <strong>Top 500 in the ATL Marathon</strong> with robotics and prototyping solutions.</p>
+                    </div>
+
+                    <div class="info-panel-card">
+                        <div class="achievement-highlight-badge"><i class="fa-solid fa-masks-theater"></i> 126 School Points</div>
+                        <h3>Kerala School Kalolsavam</h3>
+                        <p>Active district and state cultural participant, highlighted by the <strong>HSS Oppana (2023–24 showcase)</strong> and <strong>126 school points</strong> in the 2023 Kalolsavam cycle.</p>
+                    </div>
+
+                    <div class="info-panel-card">
+                        <div class="achievement-highlight-badge"><i class="fa-solid fa-award"></i> NMMS &bull; 4.3 / 5 Rating</div>
+                        <h3>Scholarships &amp; Public Standing</h3>
+                        <p>Regular qualifiers in the <strong>National Means-cum-Merit Scholarship (NMMS)</strong> for Palakkad district, and rated <strong>4.3 / 5</strong> across 50 ratings on Justdial.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
     </main>
 
     <!-- Footer -->
@@ -277,11 +347,12 @@
                         <span>PTMHSS Thrikkadeeri</span>
                     </div>
                     <p class="school-address">
-                        Thrikkadeeri Panchayat, Ottapalam Taluk,<br>
-                        Palakkad District, Kerala, India - 679502
+                        Kuttikkode, Thrikkadeeri-II,<br>
+                        Ottapalam–Cherpulassery Road,<br>
+                        Palakkad, Kerala – 679502
                     </p>
                     <p class="udise-code">
-                        <strong>UDISE School Code:</strong> 32060800513
+                        <strong>UDISE:</strong> 32060800513 | <strong>HS:</strong> 20044 | <strong>HSS:</strong> 9137
                     </p>
                     <div class="social-links">
                         <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
@@ -299,14 +370,14 @@
                             <i class="fa-solid fa-phone"></i>
                             <div>
                                 <span>High School (HS):</span>
-                                <a href="tel:04662380351">0466 2380351</a>
+                                <a href="tel:04662380351">0466-2380351</a>
                             </div>
                         </div>
                         <div class="contact-row">
                             <i class="fa-solid fa-phone"></i>
                             <div>
-                                <span>Higher Secondary (HSE):</span>
-                                <a href="tel:04662380352">0466 2380352</a>
+                                <span>Higher Secondary (HSS):</span>
+                                <a href="tel:04662380352">0466-2380352</a>
                             </div>
                         </div>
                         <div class="contact-row">
@@ -319,8 +390,15 @@
                         <div class="contact-row">
                             <i class="fa-solid fa-envelope"></i>
                             <div>
-                                <span>HSE Email:</span>
+                                <span>HSS Email:</span>
                                 <a href="mailto:ptm9137@gmail.com">ptm9137@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-row">
+                            <i class="fa-solid fa-clock"></i>
+                            <div>
+                                <span>Hours:</span>
+                                <span>Mon–Sat, 9:00 AM – 5:00 PM</span>
                             </div>
                         </div>
                     </div>
