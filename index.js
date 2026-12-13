@@ -481,12 +481,19 @@ document.addEventListener('DOMContentLoaded', () => {
             bodyEl.style.overflow = '';
         };
 
-        // Attach click events to gallery items
+        // Attach click and keyboard events to gallery items
         galleryItems.forEach(item => {
-            item.addEventListener('click', () => {
+            const triggerOpen = () => {
                 const visibleItems = getVisibleGalleryItems();
                 const idx = visibleItems.indexOf(item);
                 openLightbox(idx);
+            };
+            item.addEventListener('click', triggerOpen);
+            item.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    triggerOpen();
+                }
             });
         });
 
