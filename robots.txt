@@ -1,5 +1,5 @@
 ﻿# robots.txt for PTMHSS Thrikkadeeri
-# https://ptmhss.in
+# https://www.ptmhss.in
 
 User-agent: *
 Allow: /
@@ -11,7 +11,7 @@ Disallow: /admin.html
 # Disallow: /assets/
 
 # Sitemap location
-Sitemap: https://ptmhss.in/sitemap.xml
+Sitemap: https://www.ptmhss.in/sitemap.xml
 
 # Crawl-delay (optional, be gentle with the server)
 Crawl-delay: 5

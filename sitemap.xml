@@ -6,7 +6,7 @@
 
   <!-- Homepage -->
   <url>
-    <loc>https://ptmhss.in/</loc>
+    <loc>https://www.ptmhss.in/</loc>
     <lastmod>2026-06-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
@@ -14,7 +14,7 @@
 
   <!-- About Page -->
   <url>
-    <loc>https://ptmhss.in/about</loc>
+    <loc>https://www.ptmhss.in/about</loc>
     <lastmod>2026-06-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
@@ -22,7 +22,7 @@
 
   <!-- Academics Page -->
   <url>
-    <loc>https://ptmhss.in/academics</loc>
+    <loc>https://www.ptmhss.in/academics</loc>
     <lastmod>2026-06-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
@@ -30,7 +30,7 @@
 
   <!-- Contact & Admissions - High value page -->
   <url>
-    <loc>https://ptmhss.in/contact</loc>
+    <loc>https://www.ptmhss.in/contact</loc>
     <lastmod>2026-06-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
@@ -38,7 +38,7 @@
 
   <!-- Facilities Page -->
   <url>
-    <loc>https://ptmhss.in/facilities</loc>
+    <loc>https://www.ptmhss.in/facilities</loc>
     <lastmod>2026-06-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -46,7 +46,7 @@
 
   <!-- Clubs & Activities Page -->
   <url>
-    <loc>https://ptmhss.in/clubs</loc>
+    <loc>https://www.ptmhss.in/clubs</loc>
     <lastmod>2026-06-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -54,7 +54,7 @@
 
   <!-- Gallery Page -->
   <url>
-    <loc>https://ptmhss.in/gallery</loc>
+    <loc>https://www.ptmhss.in/gallery</loc>
     <lastmod>2026-06-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
